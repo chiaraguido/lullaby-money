@@ -1,0 +1,5 @@
+Contact: mailto:privacy@lullaby.money
+Expires: 2027-06-30T23:59:59Z
+Preferred-Languages: fr, it, en
+Canonical: https://lullaby.money/.well-known/security.txt
+Policy: https://lullaby.money/security/
