@@ -37,4 +37,4 @@ $('f').addEventListener('input',calcola);$('f').addEventListener('focusout',e=>{
 /* si manda solo la pagina, mai i numeri: qui c'e' il saldo */
 $('manda').onclick=async()=>{const url=location.origin+location.pathname,b=$('manda'),prima=b.textContent;try{if(navigator.share&&matchMedia('(pointer:coarse)').matches)return await navigator.share({title:document.title,url});await navigator.clipboard.writeText(url);b.textContent=X.copiato;setTimeout(()=>b.textContent=prima,2200)}catch(e){}};
 calcola();
-</script></body></html>
+</script><script src="/da.js" defer></script></body></html>

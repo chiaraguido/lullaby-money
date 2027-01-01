@@ -30,4 +30,4 @@ const CAMPI=['che','t','i','m','o','a','r'],stato=()=>CAMPI.map(k=>k+'='+encodeU
 $('uno').onclick=()=>{$('che').value='t';$('i').value='1';$('m').value='1';$('o').value='365';$('a').value='67';$('r').value='10';calcola()};
 $('manda').onclick=async()=>{const url=location.origin+location.pathname+'#'+stato(),b=$('manda');try{if(navigator.share&&matchMedia('(pointer:coarse)').matches)return await navigator.share({title:document.title,text:$('et').textContent+' '+$('gr').textContent,url});await navigator.clipboard.writeText(url);b.textContent='Link copiato';setTimeout(()=>b.textContent='Mandalo a qualcuno',2200)}catch(e){if(e.name!=='AbortError')location.hash=stato()}};
 $('f').addEventListener('input',calcola);['t','i','m'].forEach(k=>$(k).addEventListener('blur',()=>{$(k).value=num(k).toLocaleString(LOC)}));addEventListener('resize',calcola);calcola();document.fonts&&document.fonts.ready.then(calcola);
-</script></body></html>
+</script><script src="/da.js" defer></script></body></html>

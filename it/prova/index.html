@@ -31,4 +31,4 @@ header span a+a{margin-left:18px}@media(max-width:480px){.su header{font-size:15
 const $=i=>document.getElementById(i);
 $('f').onsubmit=e=>{e.preventDefault();const f=e.target,b=f.querySelector('button');b.disabled=true;$('pr').textContent="Un attimo…";
  fetch(f.action,{method:'POST',mode:'no-cors',body:new FormData(f)}).then(()=>{f.reset();$('pr').textContent="Grazie. Ti scriviamo quando esce."}).catch(()=>{$('pr').textContent="Non ha funzionato. Riprova tra un momento."}).finally(()=>b.disabled=false)};
-}</script></body></html>
+}</script><script src="/da.js" defer></script></body></html>
